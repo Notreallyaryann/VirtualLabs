@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluorescein Synthesis Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="header">
+            <h1>Synthesis of Fluorescein and its Spectroscopy</h1>
+        </div>
+        
+        <div class="content">
+            <!-- Lab Area -->
+            <div class="lab-area">
+                <div class="lab-table">
+                   
+                    
+                    <!-- Weighing Scale -->
+                    <div class="equipment scale" id="scale">
+                        <div class="scale-display">0.00 g</div>
+                        <div class="scale-plate"></div>
+                        <div class="scale-base"></div>
+                        <span class="tooltip">Digital Weighing Scale</span>
+                    </div>
+                    
+                    <!-- Heating Setup -->
+                    <div class="equipment heating-setup" id="heatingSetup">
+                        <div class="heating-mantle" id="heatingMantle">
+                            <div class="mantle-body"></div>
+                            <div class="mantle-glow"></div>
+                        </div>
+                        <div class="flask-holder">
+                            <div class="flask" id="mainFlask">
+                                <div class="flask-neck"></div>
+                                <div class="flask-body">
+                                    <div class="flask-liquid" id="flaskLiquid"></div>
+                                    <div class="magnetic-bead" id="magneticBead"></div>
+                                    <div class="bubbles" id="bubbles"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="tooltip">Heating Mantle with Round Bottom Flask</span>
+                    </div>
+                    
+                    <!-- Beaker -->
+                    <div class="equipment beaker" id="beaker">
+                        <div class="beaker-body">
+                            <div class="beaker-liquid" id="beakerLiquid"></div>
+                        </div>
+                        <span class="tooltip">Beaker</span>
+                    </div>
+                    
+                    <!-- Dropper -->
+                    <div class="equipment dropper" id="dropper">
+                        <div class="dropper-bulb"></div>
+                        <div class="dropper-tube">
+                            <div class="dropper-liquid" id="dropperLiquid"></div>
+                        </div>
+                        <span class="tooltip">Dropper</span>
+                    </div>
+                </div>
+                
+                <!-- Chemical Bottles -->
+                <div class="chemicals-shelf">
+                    <div class="chemical-bottle" id="phthalic" data-chemical="phthalic">
+                        <div class="bottle-body">
+                            <div class="bottle-liquid" style="background: #f5f5dc;"></div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Phthalic Anhydride</span>
+                            <span class="chemical-amount">0.5g</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chemical-bottle" id="resorcinol" data-chemical="resorcinol">
+                        <div class="bottle-body">
+                            <div class="bottle-liquid" style="background: #ffe4e1;"></div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Resorcinol</span>
+                            <span class="chemical-amount">0.75g</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chemical-bottle" id="h2so4" data-chemical="h2so4">
+                        <div class="bottle-body">
+                            <div class="bottle-liquid" style="background: rgba(255,255,255,0.3);"></div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Conc. H₂SO₄</span>
+                            <span class="chemical-amount">2-3 drops</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chemical-bottle" id="water" data-chemical="water">
+                        <div class="bottle-body">
+                            <div class="bottle-liquid" style="background: rgba(135,206,235,0.5);"></div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Distilled Water</span>
+                            <span class="chemical-amount">10ml</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chemical-bottle" id="ammonia" data-chemical="ammonia">
+                        <div class="bottle-body">
+                            <div class="bottle-liquid" style="background: rgba(230,230,250,0.7);"></div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Ammonia Solution</span>
+                            <span class="chemical-amount">5ml</span>
+                        </div>
+                    </div>
+                    
+                    <div class="chemical-bottle" id="bead" data-chemical="bead">
+                        <div class="bottle-body">
+                            <div class="bead-container">
+                                <div class="bead-item"></div>
+                            </div>
+                        </div>
+                        <div class="bottle-cap"></div>
+                        <div class="bottle-label">
+                            <span class="chemical-name">Magnetic Bead</span>
+                            <span class="chemical-amount">1 piece</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Instructions Panel -->
+            <div class="instructions-panel">
+                <div class="step-indicator">
+                    <div class="step" data-step="1"><span>1</span></div>
+                    <div class="step" data-step="2"><span>2</span></div>
+                    <div class="step" data-step="3"><span>3</span></div>
+                    <div class="step" data-step="4"><span>4</span></div>
+                    <div class="step" data-step="5"><span>5</span></div>
+                    <div class="step" data-step="6"><span>6</span></div>
+                    <div class="step" data-step="7"><span>7</span></div>
+                    <div class="step" data-step="8"><span>8</span></div>
+                    <div class="step" data-step="9"><span>9</span></div>
+                </div>
+                
+                <div class="instruction-card">
+                    <h2 id="stepTitle">Welcome</h2>
+                    <p id="stepInstruction">Click Start to begin the fluorescein synthesis experiment.</p>
+                    <div class="action-hint" id="actionHint"></div>
+                </div>
+                
+                <div class="controls">
+                    <button id="voiceBtn" class="btn btn-voice" title="Toggle Voice">
+                        🔊
+                    </button>
+                    <button id="resetBtn" class="btn btn-reset">Reset</button>
+                    <button id="nextBtn" class="btn btn-next">Start</button>
+                </div>
+                
+                <div class="observation-panel" id="observationPanel">
+                    <h3>Observations</h3>
+                    <ul id="observationList"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
